@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Euro Concept Ingénierie</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo"><img src="images/logo.png" alt="Euro Concept Ingénierie Logo"></a>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link" data-key="nav_accueil">Accueil</a></li>
+                    <li class="nav-item"><a href="a-propos.html" class="nav-link" data-key="nav_a_propos">À Propos</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link" data-key="nav_services">Services</a></li>
+                    <li class="nav-item"><a href="projets.html" class="nav-link" data-key="nav_projets">Projets</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link" data-key="nav_contact">Contact</a></li>
+                </ul>
+                <div class="lang-switcher">
+                    <a href="#" class="lang-link" data-lang="fr">🇫🇷</a>
+                    <a href="#" class="lang-link" data-lang="en">🇺🇸</a>
+                </div>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="contact-main" class="container">
+            <h2 class="section-title" data-key="contact_main_h2">Contactez-nous</h2>
+            <p style="text-align: center; max-width: 800px; margin: -2rem auto 3rem auto;" data-key="contact_main_p">Pour toute demande d'information, devis ou consultation, n'hésitez pas à nous contacter. Notre équipe est à votre écoute pour discuter de votre projet.</p>
+            
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <h3 data-key="contact_form_h3">Envoyer un message</h3>
+                    <form action="#" method="POST">
+                        <!-- Note: Le formulaire est statique et ne fonctionnera pas sans backend. -->
+                        <div class="form-group">
+                            <label for="name" data-key="form_label_name">Nom complet</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-key="form_label_email">Adresse e-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" data-key="form_label_subject">Sujet</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-key="form_label_message">Votre message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn" data-key="form_btn_send">Envoyer</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h3 data-key="contact_info_h3">Nos Coordonnées</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> <span data-key="contact_info_address">25, Boulevard Mohammed V, Casablanca, Maroc</span></p>
+                    <p><i class="fas fa-phone"></i> <span data-key="contact_info_phone">+212 6 82 42 89 78</span></p>
+                    <p><i class="fas fa-envelope"></i> <span data-key="contact_info_email">contact@euroconcept-ing.ma</span></p>
+                    
+                    <h3 style="margin-top: 2rem;" data-key="contact_info_hours_h3">Horaires d'ouverture</h3>
+                    <p><i class="fas fa-clock"></i> <span data-key="contact_info_hours_p">Lundi - Vendredi : 8h30 - 18h00</span></p>
+
+                </div>
+            </div>
+
+            <div class="map-container">
+                <h2 class="section-title" style="margin-bottom: 3rem;" data-key="map_h2">Notre Emplacement</h2>
+                <!-- Google Maps Embed -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.681126352181!2d-7.62025088479637!3d33.58778108073537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7d2edbadc5cc1%3A0x7f3c55c3a3f4a4b3!2sBoulevard%20Mohammed%20V%2C%20Casablanca!5e0!3m2!1sfr!2sma!4v1672864512345" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html" data-key="nav_accueil">Accueil</a></li>
+                <li><a href="a-propos.html" data-key="nav_a_propos">À Propos</a></li>
+                <li><a href="services.html" data-key="nav_services">Services</a></li>
+                <li><a href="projets.html" data-key="nav_projets">Projets</a></li>
+                <li><a href="contact.html" data-key="nav_contact">Contact</a></li>
+            </ul>
+            <p class="copyright" data-key="footer_copyright">&copy; 2025 Euro Concept Ingénierie. Tous droits réservés. | Mentions Légales</p>
+        </div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+
+    <a href="https://wa.me/212682428978" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>

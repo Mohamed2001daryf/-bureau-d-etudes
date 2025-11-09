@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Euro Concept Ingénierie</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo"><img src="images/logo.png" alt="Euro Concept Ingénierie Logo"></a>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link active" data-key="nav_accueil">Accueil</a></li>
+                    <li class="nav-item"><a href="a-propos.html" class="nav-link" data-key="nav_a_propos">À Propos</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link" data-key="nav_services">Services</a></li>
+                    <li class="nav-item"><a href="projets.html" class="nav-link" data-key="nav_projets">Projets</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link" data-key="nav_contact">Contact</a></li>
+                </ul>
+                <div class="lang-switcher">
+                    <a href="#" class="lang-link" data-lang="fr">🇫🇷</a>
+                    <a href="#" class="lang-link" data-lang="en">🇺🇸</a>
+                </div>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 data-key="hero_h1">Excellence en Ingénierie et Conception de Structures</h1>
+                <p data-key="hero_p">Euro Concept Ingénierie transforme vos idées en réalité avec des solutions innovantes et durables pour les bâtiments et les charpentes métalliques.</p>
+                <a href="contact.html" class="btn" data-key="hero_btn">Demander un devis</a>
+            </div>
+        </section>
+
+        <!-- About Preview Section -->
+        <section id="about-preview" class="container">
+            <h2 class="section-title" data-key="about_preview_h2">Notre Bureau d'Études</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 data-key="about_preview_h3">Qui sommes-nous ?</h3>
+                    <p data-key="about_preview_p1">Euro Concept Ingénierie est un bureau d'études techniques spécialisé dans la conception et le calcul de structures pour le bâtiment et l'industrie. Forts d'une expertise reconnue au Maroc, nous nous engageons à fournir des solutions techniques optimisées, sécurisées et économiques.</p>
+                    <p data-key="about_preview_p2">Notre mission est d'accompagner nos clients, de la phase de conception à la réalisation du projet, en garantissant la qualité, le respect des délais et des normes en vigueur.</p>
+                    <a href="a-propos.html" class="btn" data-key="about_preview_btn">En savoir plus</a>
+                </div>
+                <div class="about-image">
+                    <img src="images/about.jpg" alt="About Us Image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Preview Section -->
+        <section id="services-preview" style="background-color: var(--secondary-color);">
+            <div class="container">
+                <h2 class="section-title" data-key="services_preview_h2">Nos Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-building"></i>
+                        <h3 data-key="service_1_h3">Études de Bâtiments</h3>
+                        <p data-key="service_1_p">Conception et calcul de structures en béton armé pour tous types de bâtiments (résidentiel, commercial, industriel).</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-industry"></i>
+                        <h3 data-key="service_2_h3">Charpentes Métalliques</h3>
+                        <p data-key="service_2_p">Design, modélisation 3D et calcul de charpentes métalliques complexes pour usines, entrepôts et ouvrages spéciaux.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-drafting-compass"></i>
+                        <h3 data-key="service_3_h3">Plans & Suivi de Projets</h3>
+                        <p data-key="service_3_p">Élaboration des plans d'exécution et suivi rigoureux des chantiers pour assurer une conformité parfaite avec les études.</p>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="services.html" class="btn" data-key="services_preview_btn">Voir tous les services</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html" data-key="nav_accueil">Accueil</a></li>
+                <li><a href="a-propos.html" data-key="nav_a_propos">À Propos</a></li>
+                <li><a href="services.html" data-key="nav_services">Services</a></li>
+                <li><a href="projets.html" data-key="nav_projets">Projets</a></li>
+                <li><a href="contact.html" data-key="nav_contact">Contact</a></li>
+            </ul>
+            <p class="copyright" data-key="footer_copyright">&copy; 2025 Euro Concept Ingénierie. Tous droits réservés. | Mentions Légales</p>
+        </div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+
+    <a href="https://wa.me/212682428978" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>
